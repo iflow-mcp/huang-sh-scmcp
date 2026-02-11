@@ -1,5 +1,5 @@
 [project]
-name = "scmcp"
+name = "iflow-mcp_huang-sh-scmcp"
 dynamic = ["version"] 
 description = "An MCP server for scRNA-Seq analysis with natural language!"
 readme = "README.md"
@@ -31,4 +31,7 @@ dev = [
 ]
 
 [tool.hatch.version]
-path = "src/scmcp/__init__.py"  # 指定版本号所在的文件路径
+path = "src/scmcp/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scmcp"]
